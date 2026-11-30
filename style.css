@@ -429,6 +429,10 @@ hr {
     border-radius: 30px;
 }
 
+.grupo p {
+    justify-content: center;
+    text-align: center;
+
 /* Experiências */
 .experiencias {
     display: flex;
@@ -442,7 +446,7 @@ hr {
 .experiencias-grade {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    justify-items: center;
+    justify-content: center;
     gap: 25px;
     width: 100%;
 }
