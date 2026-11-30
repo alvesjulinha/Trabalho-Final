@@ -306,6 +306,10 @@ hr {
     font-size: 20px;
 }
 
+.introducao p{
+    text-align: justify;
+}
+
 .ativo {
     color: var(--champanhe);
     font-weight: bold;
@@ -376,7 +380,7 @@ hr {
 
 .grupos-estudos p {
     font-size: 15px;
-    text-align: center;
+    text-align: justify;
     padding: 8px;
 }
 
@@ -496,7 +500,7 @@ hr {
 
 .projeto p {
     font-size: 15px;
-    text-align: center;
+    text-align: justify;
     padding: 15px;
     padding-bottom: 8px;
 }
@@ -616,7 +620,7 @@ hr {
 
 .redes-sociais-grade {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
     width: 100%;
     padding: 20px;
@@ -664,6 +668,10 @@ hr {
 
 .redes-sociais:hover {
     background-color: var(--rosa-claro);
+}
+
+.redes-sociais h2{
+    font-size: 110%;
 }
 
 .redes-sociais a {
