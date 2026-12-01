@@ -677,6 +677,7 @@ hr {
     background-size: cover;
     background-position: center;
     margin: 45px;
+    margin-bottom: 70px;
     padding: 30px;
     border: var(--rosa) solid 2px;
     border-radius: 25px;
